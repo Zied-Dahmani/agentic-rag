@@ -1,6 +1,6 @@
-# ScoutAgent-LG: Agentic RAG with LangGraph
+# Agentic RAG with LangGraph
 
-A minimal educational demo showing **Agentic RAG** using LangGraph's proper tool annotations.
+A minimal demo showing **Agentic RAG** using LangGraph.
 
 ## Key Features
 
