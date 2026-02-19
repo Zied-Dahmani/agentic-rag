@@ -1,0 +1,15 @@
+ScoutAgent Company Information
+==============================
+
+ScoutAgent was founded in 2023 by a team of AI researchers.
+The company is headquartered in San Francisco, California.
+
+Our mission is to make AI-powered search accessible to everyone.
+We specialize in building intelligent retrieval systems.
+
+Key Products:
+- ScoutSearch: Enterprise search solution
+- ScoutBot: Conversational AI assistant
+- ScoutAPI: Developer-friendly search API
+
+The company has 50 employees and is growing rapidly.

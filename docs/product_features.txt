@@ -1,0 +1,21 @@
+ScoutSearch Product Features
+============================
+
+ScoutSearch is our flagship enterprise search product.
+
+Core Features:
+- Semantic search across all company documents
+- Real-time indexing of new content
+- Role-based access control
+- Multi-language support (20+ languages)
+
+Technical Specs:
+- Query latency: under 100ms
+- Supports PDF, Word, Excel, and plain text
+- REST API and Python SDK available
+- Can index up to 10 million documents
+
+Pricing:
+- Starter: $99/month (up to 100k documents)
+- Business: $499/month (up to 1M documents)
+- Enterprise: Custom pricing

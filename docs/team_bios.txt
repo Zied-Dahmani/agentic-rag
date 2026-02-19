@@ -1,0 +1,24 @@
+ScoutAgent Team Bios
+====================
+
+Leadership Team:
+
+Sarah Chen - CEO & Co-founder
+- Previously led AI research at TechCorp
+- PhD in Computer Science from Stanford
+- 15 years of experience in machine learning
+
+Marcus Johnson - CTO & Co-founder
+- Former principal engineer at SearchGiant
+- Expert in distributed systems
+- Built search engines processing billions of queries
+
+Elena Rodriguez - VP of Product
+- Product leader with 10 years experience
+- Previously at DataFlow and CloudBase
+- Passionate about user experience
+
+David Kim - VP of Engineering
+- Manages a team of 25 engineers
+- Specialized in NLP and information retrieval
+- Open source contributor
